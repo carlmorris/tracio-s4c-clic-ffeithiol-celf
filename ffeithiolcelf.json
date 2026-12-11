@@ -1,22 +1,60 @@
 {
   "progs": [
     {
+      "count": "3",
+      "days_to_expire": "149",
+      "series_title": "Y Llinell Las",
+      "programme_title": "3. Chwarae Cuddio",
+      "short_billing": "Cipolwg ar waith Heddlu Gogledd Cymru.",
+      "thumbnail_url": "Y_Llinell_Las_2026S4C_C5_P3_Ellie_Emma-2.jpg",
+      "duration": "48",
+      "genre": "Ffeithiol a'r Celfyddydau",
+      "genre_id": "1",
+      "full_billing": "Tân mewn fflat, bwa croes a phobol yn chwarae cuddio sy'n achosi pryder i'r swyddogion wythnos yma.",
+      "clic_aired": "10 Rhagfyr 2026",
+      "fav_id": "925072130",
+      "id": "948088196",
+      "series_id": "948088177",
+      "title": "Y Llinell Las",
+      "date_broadcast": "2026-12-14 21:35:00",
+      "vs": "0"
+    },
+    {
       "count": "24",
       "days_to_expire": "34",
       "series_title": "Heno",
       "programme_title": "",
-      "short_billing": "Mae Daf Wyn wedi bod yn sgwrsio â pherchnogion Siop Sian.",
+      "short_billing": "Byddwn ni'n dathlu Diwrnod Siwmper Nadolig Achub y Plant. ",
       "thumbnail_url": "Heno_2026-27_cyfres_grwp_50.jpg",
       "duration": "23",
       "genre": "Ffeithiol a'r Celfyddydau",
       "genre_id": "1",
-      "full_billing": "Mae Daf Wyn wedi bod draw yng Nghrymych i sgwrsio â pherchnogion Siop Sian, sy'n ymddeol ar ôl hanner can mlynedd.",
-      "clic_aired": "9 Rhagfyr 2026",
+      "full_billing": "Byddwn ni'n dathlu Diwrnod Siwmper Nadolig Achub y Plant ac yn mynd yn fyw i Gaerdydd ar gyfer gornest focsio nesaf y Brodyr Croft.",
+      "clic_aired": "10 Rhagfyr 2026",
       "fav_id": "520950912",
-      "id": "949085177",
+      "id": "949085184",
       "series_id": "949083912",
       "title": "Heno",
-      "date_broadcast": "2026-12-10 12:30:00",
+      "date_broadcast": "2026-12-11 12:30:00",
+      "vs": "0"
+    },
+    {
+      "count": "4",
+      "days_to_expire": "149",
+      "series_title": "Cynefin - Cyfres 2",
+      "programme_title": "Bro Ddyfi",
+      "short_billing": "Bydd Heledd Cynwal, Iestyn Jones a Siôn Tomos Owen yn crwydro Bro Ddyfi, bro sy'n ymestyn dros dair sir a sy'n ffin rhwng y de a'r gogledd. Er fod yr hen senedd-dy yng nghanol tref Machynlleth yn enwog, mae llawer mwy i'r ardal na hanesion Owain Glynd–r. Yn ogystal â theithio lawr Afon Ddyfi byddwn yn ymweld ag un o orsafoedd trên distawaf Cymru ac yn dod ar draws anifail annisgwyl iawn ar Gors Ddyfi.",
+      "thumbnail_url": "Cynefin_2019_P4_Bro_Ddyfi_001.jpg",
+      "duration": "47",
+      "genre": "Ffeithiol a'r Celfyddydau",
+      "genre_id": "1",
+      "full_billing": "Bydd Heledd Cynwal, Iestyn Jones a Siôn Tomos Owen yn crwydro Bro Ddyfi, bro sy'n ymestyn dros dair sir a sy'n ffin rhwng y de a'r gogledd. Er fod yr hen senedd-dy yng nghanol tref Machynlleth yn enwog, mae llawer mwy i'r ardal na hanesion Owain Glynd–r. Yn ogystal â theithio lawr Afon Ddyfi byddwn yn ymweld ag un o orsafoedd trên distawaf Cymru ac yn dod ar draws anifail annisgwyl iawn ar Gors Ddyfi.",
+      "clic_aired": "10 Rhagfyr 2026",
+      "fav_id": "796376120",
+      "id": "798832407",
+      "series_id": "798832346",
+      "title": "Cynefin - Cyfres 2",
+      "date_broadcast": "2026-12-10 15:05:00",
       "vs": "0"
     },
     {
@@ -24,18 +62,18 @@
       "days_to_expire": "34",
       "series_title": "Prynhawn Da",
       "programme_title": "",
-      "short_billing": "Cyfres gylchgrawn dyddiol gydag eitemau amrywiol.",
+      "short_billing": "Bydd Huw yn y stiwdio gyda'i awgrymiadau ffasiwn diweddaraf.",
       "thumbnail_url": "Prynhawn_Da_2026S4C_cyfres_grwp_55.jpg",
       "duration": "41",
       "genre": "Ffeithiol a'r Celfyddydau",
       "genre_id": "1",
-      "full_billing": "Bydd Megan Nobile yn rhannu ei dewis o lyfrau Nadolig, a chawn flas ar garol Ysgol yr Hendy yng Nghystadleuaeth Carol yr Wyl eleni.",
-      "clic_aired": "9 Rhagfyr 2026",
+      "full_billing": "Bydd Huw yn y stiwdio gyda'i awgrymiadau ffasiwn diweddaraf, a chawn gyngor coginio gan Mikey Bell.",
+      "clic_aired": "10 Rhagfyr 2026",
       "fav_id": "520950923",
-      "id": "949075195",
+      "id": "949075202",
       "series_id": "949073930",
       "title": "Prynhawn Da",
-      "date_broadcast": "2026-12-09 14:05:00",
+      "date_broadcast": "2026-12-10 14:05:00",
       "vs": "0"
     },
     {
@@ -59,7 +97,7 @@
     },
     {
       "count": "2",
-      "days_to_expire": "148",
+      "days_to_expire": "147",
       "series_title": "Codi Hwyl - Cyfres 6",
       "programme_title": "Tobermory ac Ynys Mull",
       "short_billing": "Ymdrech John Pierce Jones a Dilwyn Morgan i hwylio o gwmpas Ynysoedd Heledd a gorllewin yr Alban.",
@@ -78,7 +116,7 @@
     },
     {
       "count": "1",
-      "days_to_expire": "148",
+      "days_to_expire": "147",
       "series_title": "Canu Gyda Fy Arwr - Cyfres 4",
       "programme_title": "Aled Jones",
       "short_billing": "Y tro hwn, cyfle i berfformio gydag Aled Jones.",
@@ -97,7 +135,7 @@
     },
     {
       "count": "8",
-      "days_to_expire": "147",
+      "days_to_expire": "146",
       "series_title": "Ffermio",
       "programme_title": "",
       "short_billing": "Cyfres sy'n edrych ar y byd amaeth.",
@@ -115,27 +153,8 @@
       "vs": "0"
     },
     {
-      "count": "1",
-      "days_to_expire": "0",
-      "series_title": "Y Tywydd (Nos Lun)",
-      "programme_title": "",
-      "short_billing": "Rhagolygon tywydd yr wythnos.",
-      "thumbnail_url": "Y_Tywydd_2025S4C_Gwanwyn_099.jpg",
-      "duration": "2",
-      "genre": "Ffeithiol a'r Celfyddydau",
-      "genre_id": "1",
-      "full_billing": "Rhagolygon tywydd yr wythnos.",
-      "clic_aired": "7 Rhagfyr 2026",
-      "fav_id": "949106349",
-      "id": "949106706",
-      "series_id": "949106349",
-      "title": "Y Tywydd (Nos Lun)",
-      "date_broadcast": "2026-12-07 21:33:00",
-      "vs": "0"
-    },
-    {
       "count": "4",
-      "days_to_expire": "147",
+      "days_to_expire": "146",
       "series_title": "Portmeirion",
       "programme_title": "",
       "short_billing": "Mae Portmeirion yn camu'n ôl i fyd The Prisoner.",
@@ -154,7 +173,7 @@
     },
     {
       "count": "3",
-      "days_to_expire": "147",
+      "days_to_expire": "146",
       "series_title": "Sgwrs Dan y Lloer",
       "programme_title": "Margaret Williams",
       "short_billing": "Sgwrsio dan olau'r lloer gyda un o'n sêr ni: Margaret Williams.",
@@ -173,7 +192,7 @@
     },
     {
       "count": "2",
-      "days_to_expire": "147",
+      "days_to_expire": "146",
       "series_title": "Ysbyty",
       "programme_title": "Dan Bwysau",
       "short_billing": "Awn i Adran Argyfwng Maelor Wrecsam.",
@@ -192,7 +211,7 @@
     },
     {
       "count": "9",
-      "days_to_expire": "146",
+      "days_to_expire": "145",
       "series_title": "Y Ffair Aeaf",
       "programme_title": "Uchafbwyntiau'r Ffair Aeaf",
       "short_billing": "Uchafbwyntiau Ffair Aeaf Frenhinol Cymru 2026.",
@@ -211,7 +230,7 @@
     },
     {
       "count": "6",
-      "days_to_expire": "145",
+      "days_to_expire": "144",
       "series_title": "Dan Do",
       "programme_title": "",
       "short_billing": "Byddwn yn camu nôl i'r 60au a 70au yn ardal Llanelli.",
@@ -226,44 +245,6 @@
       "series_id": "872656845",
       "title": "Dan Do",
       "date_broadcast": "2026-12-23 12:05:00",
-      "vs": "0"
-    },
-    {
-      "count": "2",
-      "days_to_expire": "143",
-      "series_title": "Y Llinell Las",
-      "programme_title": "2. Dwylo Blewog",
-      "short_billing": "Cyffuriau, vêps anghyfreithlon a cheffylau gwyllt.",
-      "thumbnail_url": "Y_Llinell_Las_2026S4C_C5_P2_Wil_Georgia-3.jpg",
-      "duration": "47",
-      "genre": "Ffeithiol a'r Celfyddydau",
-      "genre_id": "1",
-      "full_billing": "Cyffuriau, Vêps anghyfreithlon a cheffylau gwyllt sy'n cadw'r swyddogion ar eu traed y tro hwn. ",
-      "clic_aired": "3 Rhagfyr 2026",
-      "fav_id": "925072130",
-      "id": "948088189",
-      "series_id": "948088177",
-      "title": "Y Llinell Las",
-      "date_broadcast": "2026-12-07 21:35:00",
-      "vs": "0"
-    },
-    {
-      "count": "3",
-      "days_to_expire": "143",
-      "series_title": "Cynefin - Cyfres 2",
-      "programme_title": "Wrecsam",
-      "short_billing": "Bydd Heledd Cynwal, Iestyn Jones a Siôn Tomos Owen yn crwydro o amgylch Wrecsam ar drywydd straeon difyr a chudd tref ac ardal prif dref y gogledd. Mae'n amhosib ymweld â Wrecsam heb drafod ei chwrw a'i thîm pêl-droed ond mae llawer mwy i'r ardal na hynny. Tra bod cewri rhyngwladol wedi gadael eu marc yma a phenderfyniadau wedi eu gwneud yma sydd wedi ysgwyd seiliau ein diwylliant a'n diwydiant, mae un darganfyddiad anhygoel yn mynd yn ôl yn llawer, llawer pellach na'r hyn all bron unrhyw un ei ",
-      "thumbnail_url": "Cynefin_2019_P3_Wrecsam_017.jpg",
-      "duration": "47",
-      "genre": "Ffeithiol a'r Celfyddydau",
-      "genre_id": "1",
-      "full_billing": "Bydd Heledd Cynwal, Iestyn Jones a Siôn Tomos Owen yn crwydro o amgylch Wrecsam ar drywydd straeon difyr a chudd tref ac ardal prif dref y gogledd. Mae'n amhosib ymweld â Wrecsam heb drafod ei chwrw a'i thîm pêl-droed ond mae llawer mwy i'r ardal na hynny. Tra bod cewri rhyngwladol wedi gadael eu marc yma a phenderfyniadau wedi eu gwneud yma sydd wedi ysgwyd seiliau ein diwylliant a'n diwydiant, mae un darganfyddiad anhygoel yn mynd yn ôl yn llawer, llawer pellach na'r hyn all bron unrhyw un ei ",
-      "clic_aired": "3 Rhagfyr 2026",
-      "fav_id": "796376120",
-      "id": "798832389",
-      "series_id": "798832346",
-      "title": "Cynefin - Cyfres 2",
-      "date_broadcast": "2026-12-03 15:05:00",
       "vs": "0"
     },
     {
@@ -343,25 +324,6 @@
       "vs": "0"
     },
     {
-      "count": "1",
-      "days_to_expire": "140",
-      "series_title": "",
-      "programme_title": "Dai ar y Piste",
-      "short_billing": "Mae Dai Jones yn mentro i ddysgu sgio gyda Wil Yr Hafod.",
-      "thumbnail_url": "Dai_ar_y_Piste_1990S4C_001.jpg",
-      "duration": "51",
-      "genre": "Ffeithiol a'r Celfyddydau",
-      "genre_id": "1",
-      "full_billing": "Cyfle arall i weld y diweddar Dai Jones yn mentro i ddysgu sgio gyda Wil Yr Hafod ar lethrau Courmayeur.",
-      "clic_aired": "1 Rhagfyr 2026",
-      "fav_id": "21613315",
-      "id": "21613315",
-      "series_id": "",
-      "title": "Dai ar y Piste",
-      "date_broadcast": "",
-      "vs": "0"
-    },
-    {
       "count": "4",
       "days_to_expire": "140",
       "series_title": "Gwesty Aduniad - Cyfres 3",
@@ -378,6 +340,25 @@
       "series_id": "842987238",
       "title": "Gwesty Aduniad - Cyfres 3",
       "date_broadcast": "2026-12-13 22:00:00",
+      "vs": "0"
+    },
+    {
+      "count": "1",
+      "days_to_expire": "140",
+      "series_title": "",
+      "programme_title": "Dai ar y Piste",
+      "short_billing": "Mae Dai Jones yn mentro i ddysgu sgio gyda Wil Yr Hafod.",
+      "thumbnail_url": "Dai_ar_y_Piste_1990S4C_001.jpg",
+      "duration": "51",
+      "genre": "Ffeithiol a'r Celfyddydau",
+      "genre_id": "1",
+      "full_billing": "Cyfle arall i weld y diweddar Dai Jones yn mentro i ddysgu sgio gyda Wil Yr Hafod ar lethrau Courmayeur.",
+      "clic_aired": "1 Rhagfyr 2026",
+      "fav_id": "21613315",
+      "id": "21613315",
+      "series_id": "",
+      "title": "Dai ar y Piste",
+      "date_broadcast": "2026-12-25 22:00:00",
       "vs": "0"
     },
     {
@@ -401,7 +382,7 @@
     },
     {
       "count": "1",
-      "days_to_expire": "139",
+      "days_to_expire": "138",
       "series_title": "",
       "programme_title": "Y Lein - Streic Friction Dynamics",
       "short_billing": "Ffilm ddogfen yn edrych ar hanes un o'r anghydfodau diwydiannol hiraf yn hanes Prydain: Streic ffatri Friction Dynamics ar gyrion Caernarfon.",
@@ -420,7 +401,7 @@
     },
     {
       "count": "2",
-      "days_to_expire": "139",
+      "days_to_expire": "138",
       "series_title": "Cyfrinachau'r Great Escape",
       "programme_title": "",
       "short_billing": "Gwybodaeth newydd trwy hanesion carcharor Ail Ryfel Byd.",
@@ -439,7 +420,7 @@
     },
     {
       "count": "2",
-      "days_to_expire": "139",
+      "days_to_expire": "138",
       "series_title": "Llond Bol o Japan",
       "programme_title": "Pennod 2",
       "short_billing": "Y tro hwn, gwledd tofu a bwyd stryd blasus.",
@@ -458,7 +439,7 @@
     },
     {
       "count": "2",
-      "days_to_expire": "139",
+      "days_to_expire": "138",
       "series_title": "Y Fets - Cyfres 5",
       "programme_title": "",
       "short_billing": "Mae gwaith y nyrsus yn hynod bwysig er mwyn i'r practis weithredu'n effeithiol o ddydd i ddydd. Ma'n rhaid i'r tim fod yn hynod ofalus wrth drin ci peryglus dros ben sydd angen triniaeth i dynnu tyfiant cas.\r\nMa na sawl her yn wynebu Phil ac Iwan wrth iddyn nhw helpu efo'r lloia ar hyd ffermydd yr ardal. Ac mae'r rhyfel yn yr Wcrain yn cael effaith ar waith y practis.\r\nBeth fydd eu hanes yn y Fets.",
@@ -477,7 +458,7 @@
     },
     {
       "count": "4",
-      "days_to_expire": "139",
+      "days_to_expire": "138",
       "series_title": "Cerys Matthews a'r Goeden Faled",
       "programme_title": "",
       "short_billing": "Cerys Matthews sy'n mynd ar drywydd hanes deuddeg o'n caneuon gwerin mwyaf adnabyddus mewn cyfres chwe rhan.",
@@ -515,7 +496,7 @@
     },
     {
       "count": "1",
-      "days_to_expire": "138",
+      "days_to_expire": "137",
       "series_title": "",
       "programme_title": "Cowbois Tecsas",
       "short_billing": "Wil ac Aeron sy'n teithio draw i Tecsas – er mwyn gwireddu breuddwyd oes o gael bod yn gowbois! ",
@@ -534,7 +515,7 @@
     },
     {
       "count": "5",
-      "days_to_expire": "137",
+      "days_to_expire": "136",
       "series_title": "Dim Cwsg i Quinnell",
       "programme_title": "",
       "short_billing": "Mae Scott yn Amazon ac yng ngwesty Portmeirion.",
@@ -553,7 +534,7 @@
     },
     {
       "count": "2",
-      "days_to_expire": "137",
+      "days_to_expire": "136",
       "series_title": "Ein Llwybrau Celtaidd",
       "programme_title": "2. Wicklow- Sir Benfro",
       "short_billing": "Y tro hwn, rydyn ni yn Wicklow a Sir Benfro.",
@@ -591,7 +572,7 @@
     },
     {
       "count": "6",
-      "days_to_expire": "136",
+      "days_to_expire": "135",
       "series_title": "Y Byd yn ei Le",
       "programme_title": "Fodcast",
       "short_billing": "Dadlau am ddatganoli a mwy am wythnos yn y Senedd.",
@@ -610,7 +591,7 @@
     },
     {
       "count": "2",
-      "days_to_expire": "135",
+      "days_to_expire": "134",
       "series_title": "Con Jones: Twyllwr Gorau'r Byd?",
       "programme_title": "Pennod 2",
       "short_billing": "\"Twyllwr gorau'r byd\": Y Cymro Kenner Jones. ",
@@ -629,7 +610,7 @@
     },
     {
       "count": "4",
-      "days_to_expire": "133",
+      "days_to_expire": "132",
       "series_title": "Hydref Gwyllt Iolo",
       "programme_title": "Tir Gwlyb",
       "short_billing": "Yn y rhan olaf o'i daith o fywyd gwyllt gorau'r hydref, mae Iolo Williams yn crwydro afonydd, coedlannau collddail a thir gwlyb yng Ngwm Rheidol, Cors Caron a  Llynnoedd Cosmeston. Hefyd un o olygfeydd gorau'r hydref.",
@@ -648,7 +629,7 @@
     },
     {
       "count": "4",
-      "days_to_expire": "133",
+      "days_to_expire": "132",
       "series_title": "Y Cyfweliad",
       "programme_title": "Elin Fflur",
       "short_billing": "Elin Fflur sy'n cael ei holi gan y criw chwilfrydig. ",
@@ -667,7 +648,7 @@
     },
     {
       "count": "2",
-      "days_to_expire": "131",
+      "days_to_expire": "130",
       "series_title": "Eisteddfod Ffermwyr Ifanc 2026",
       "programme_title": "",
       "short_billing": "Holl gyffro Eisteddfod y Ffermwyr Ifanc 2026.",
@@ -686,7 +667,7 @@
     },
     {
       "count": "3",
-      "days_to_expire": "130",
+      "days_to_expire": "129",
       "series_title": "TABW",
       "programme_title": "Ketamine",
       "short_billing": "I ni'n mynd dan groen y 'cyffur Parti' - Ketamin.",
@@ -705,7 +686,7 @@
     },
     {
       "count": "4",
-      "days_to_expire": "130",
+      "days_to_expire": "129",
       "series_title": "Cartrefi Cymru - Cyfres 3",
       "programme_title": "Y Waun",
       "short_billing": "Yn y rhaglen hon, byddwn ni ar y ffin yn y Waun.",
@@ -724,7 +705,7 @@
     },
     {
       "count": "4",
-      "days_to_expire": "129",
+      "days_to_expire": "128",
       "series_title": "Pawb a'i Farn",
       "programme_title": "",
       "short_billing": "Y tro hwn: Trafodwn cau ysgolion bach.",
@@ -743,7 +724,7 @@
     },
     {
       "count": "6",
-      "days_to_expire": "129",
+      "days_to_expire": "128",
       "series_title": "Trefi Gwyllt Iolo",
       "programme_title": "",
       "short_billing": "Mae copyn gweddw ffug yn cuddio mewn garej.",
@@ -781,7 +762,7 @@
     },
     {
       "count": "6",
-      "days_to_expire": "125",
+      "days_to_expire": "124",
       "series_title": "Taith Bywyd - Cyfres 1",
       "programme_title": "Sian James",
       "short_billing": "Y cyn AS, Sian James, sydd ar daith bywyd.",
@@ -800,7 +781,7 @@
     },
     {
       "count": "2",
-      "days_to_expire": "9",
+      "days_to_expire": "8",
       "series_title": "Gwyl Cerdd Dant 2026",
       "programme_title": "",
       "short_billing": "Holl hwyl Gwyl Cerdd Dant Caernarfon eleni.",
@@ -819,7 +800,7 @@
     },
     {
       "count": "2",
-      "days_to_expire": "9",
+      "days_to_expire": "8",
       "series_title": "Codi Pac - Cyfres 3",
       "programme_title": "Gwyr",
       "short_billing": "Y Gwyr sydd yn serennu y tro hwn.",
@@ -857,7 +838,7 @@
     },
     {
       "count": "1",
-      "days_to_expire": "120",
+      "days_to_expire": "119",
       "series_title": "",
       "programme_title": "Cymry'r Groes Fictoria",
       "short_billing": "Cyn-gapten y Royal Marines, Owen Davis, sy'n dod i adnabod rhai o'r 17 o Gymry a enillodd y Groes Fictoria yn ystod y Rhyfel Mawr. Yn ogystal â'r morwr o Ynys Môn oedd yn rhan o ymgyrch cudd Llynges Prydain yn erbyn U-Boats yr Almaen bydd Owen yn clywed am y g–r o Gaernarfon sy'n cael ei ystyried yn 'fighter pilot' cynta'r byd. Hefyd, wrth i'r Gwarchodlu Cymreig ddathlu eu canmlwyddiant, cawn hanes y glöwr o Bontypridd ymunodd â'r gatrawd ifanc cyn brwydro yn ffosydd Ffrainc a Fflandrys.",
@@ -876,7 +857,7 @@
     },
     {
       "count": "4",
-      "days_to_expire": "120",
+      "days_to_expire": "119",
       "series_title": "Pitts Stop America",
       "programme_title": "",
       "short_billing": "Mae'r brodyr ar drywydd teulu yn ardal Scranton.",
@@ -894,8 +875,8 @@
       "vs": "0"
     },
     {
-      "count": "7",
-      "days_to_expire": "119",
+      "count": "6",
+      "days_to_expire": "118",
       "series_title": "Cefn Gwlad",
       "programme_title": "Brett Garner",
       "short_billing": "Pysgotwr prysuraf Pen Llyn-'Brummie' Brett Garner.",
@@ -914,7 +895,7 @@
     },
     {
       "count": "6",
-      "days_to_expire": "119",
+      "days_to_expire": "118",
       "series_title": "Cegin Clwyd Bryn Williams",
       "programme_title": "",
       "short_billing": "Cyfres goginio newydd gyda'r cogydd Bryn Williams ",
@@ -952,7 +933,7 @@
     },
     {
       "count": "2",
-      "days_to_expire": "115",
+      "days_to_expire": "114",
       "series_title": "Glyndwr: Gobaith a Gwaed",
       "programme_title": "Pennod 1",
       "short_billing": "Drama-ddogfen emosiynol am Glyndwr.",
@@ -971,7 +952,7 @@
     },
     {
       "count": "10",
-      "days_to_expire": "112",
+      "days_to_expire": "111",
       "series_title": "Cartrefi Cymru - Cyfres 2",
       "programme_title": "Tai Newydd",
       "short_billing": "Aled Samuel a Bethan Scorey sy'n edrych ar dai newydd.",
@@ -990,7 +971,7 @@
     },
     {
       "count": "6",
-      "days_to_expire": "105",
+      "days_to_expire": "104",
       "series_title": "Iaith ar Daith - Cyfres 2",
       "programme_title": "Joanna Scanlan",
       "short_billing": "Seleb-ddysgwyr yn paru fyny gyda llysgenhadwyr a selebs Cymraeg i ddysgu'r iaith - ar daith o amgylch Cymru! ",
@@ -1009,7 +990,7 @@
     },
     {
       "count": "6",
-      "days_to_expire": "103",
+      "days_to_expire": "102",
       "series_title": "Natur a Ni - Cyfres 1",
       "programme_title": "",
       "short_billing": "Ymunwch gyda Morgan Jones i drafod bywyd gwyllt.",
@@ -1028,7 +1009,7 @@
     },
     {
       "count": "10",
-      "days_to_expire": "99",
+      "days_to_expire": "98",
       "series_title": "Bwrdd i Dri - Cyfres 3",
       "programme_title": "Newyddion a Tywydd",
       "short_billing": "Tro hwn: 3 o'r byd newyddion a thywydd sy'n cystadlu.",
@@ -1047,7 +1028,7 @@
     },
     {
       "count": "1",
-      "days_to_expire": "98",
+      "days_to_expire": "97",
       "series_title": "",
       "programme_title": "Windrush: Rhwng Dau Fyd",
       "short_billing": "Edrychwn ar genhedlaeth Windrush Cymru.",
@@ -1066,7 +1047,7 @@
     },
     {
       "count": "2",
-      "days_to_expire": "98",
+      "days_to_expire": "97",
       "series_title": "Gronyn Gobaith: Cymry CERN",
       "programme_title": "Pennod 2",
       "short_billing": "Stori ryfeddol arbrawf mwya'r byd yn CERN, lle mae ffisegwyr o Gymru yn allweddol. O'i dechrau, wedi diwedd yr ail ryfel byd ,i'w darganfyddiadau chwyldroadol, heddychlon, mae wedi trawsnewid ffiseg a'n bywydau ni oll.",
@@ -1085,7 +1066,7 @@
     },
     {
       "count": "1",
-      "days_to_expire": "97",
+      "days_to_expire": "96",
       "series_title": "",
       "programme_title": "Alex Jones: Un diwrnod yn Aberfan ",
       "short_billing": "Dogfen ar drychineb Aberfan gydag Alex Jones.",
@@ -1104,7 +1085,7 @@
     },
     {
       "count": "6",
-      "days_to_expire": "96",
+      "days_to_expire": "95",
       "series_title": "Colleen Ramsey: Bywyd a Bwyd - 1",
       "programme_title": "",
       "short_billing": "Tro hwn: prydiau 'ffansi'.",
@@ -1123,7 +1104,7 @@
     },
     {
       "count": "6",
-      "days_to_expire": "96",
+      "days_to_expire": "95",
       "series_title": "Trysorau Cymru: Tir, Tai a Chyfrinachau",
       "programme_title": "Erddig",
       "short_billing": "Tro hwn: adeilad rhestredig Gradd I Erddig.",
@@ -1142,7 +1123,7 @@
     },
     {
       "count": "1",
-      "days_to_expire": "91",
+      "days_to_expire": "90",
       "series_title": "",
       "programme_title": "Terfysg yn y Bae",
       "short_billing": "Dogfen am Derfysgoedd Hil Caerdydd 1919. ",
@@ -1161,7 +1142,7 @@
     },
     {
       "count": "1",
-      "days_to_expire": "90",
+      "days_to_expire": "89",
       "series_title": "",
       "programme_title": "Yr Actor A'r Eicon",
       "short_billing": "Yr actor Kimberley Abodunrin sy'n dysgu mwy am Betty Campbell, prifathrawes ddu gyntaf Cymru. ",
@@ -1180,7 +1161,7 @@
     },
     {
       "count": "1",
-      "days_to_expire": "90",
+      "days_to_expire": "89",
       "series_title": "3 Lle - Cyfres 5",
       "programme_title": "Sean Fletcher",
       "short_billing": "Mae Sean Fletcher yn ein tywys o amgylch tri lleoliad.",
@@ -1199,7 +1180,7 @@
     },
     {
       "count": "1",
-      "days_to_expire": "89",
+      "days_to_expire": "88",
       "series_title": "",
       "programme_title": "Dafydd Owain: Ymarfer Byw (I'r Byw)",
       "short_billing": "Mae Dafydd yn ein gwahodd i fyd 'Ymarfer Byw'.",
@@ -1218,7 +1199,7 @@
     },
     {
       "count": "4",
-      "days_to_expire": "89",
+      "days_to_expire": "88",
       "series_title": "Teulu Shadog: Tymhorau'r Flwyddyn",
       "programme_title": "",
       "short_billing": "Mae Meinir, Sioned a Dafydd yn mynd i'r eisteddfod leol.",
@@ -1237,7 +1218,7 @@
     },
     {
       "count": "6",
-      "days_to_expire": "87",
+      "days_to_expire": "86",
       "series_title": "Dim Byd i'w Wisgo - Cyfres 2",
       "programme_title": "Eurof",
       "short_billing": "Eurof sydd yn y stiwdio steilio y tro hwn.",
@@ -1256,7 +1237,7 @@
     },
     {
       "count": "5",
-      "days_to_expire": "86",
+      "days_to_expire": "85",
       "series_title": "Athrawon",
       "programme_title": "",
       "short_billing": "Mae'r athrawon yn cyrraedd diwedd eu blwyddyn brawf.",
@@ -1275,7 +1256,7 @@
     },
     {
       "count": "4",
-      "days_to_expire": "86",
+      "days_to_expire": "85",
       "series_title": "Gwalia Aleighcia",
       "programme_title": "",
       "short_billing": "Bydd Aleighcia yn dysgu am ddau hanes cythryblus.",
@@ -1313,7 +1294,7 @@
     },
     {
       "count": "6",
-      "days_to_expire": "84",
+      "days_to_expire": "83",
       "series_title": "Y Sin",
       "programme_title": "",
       "short_billing": "Mae Joe yn cwrdd â Llyr Evans yng Nghaerdydd.",
@@ -1327,25 +1308,6 @@
       "id": "931526088",
       "series_id": "931525915",
       "title": "Y Sin",
-      "date_broadcast": "",
-      "vs": "0"
-    },
-    {
-      "count": "6",
-      "days_to_expire": "83",
-      "series_title": "Iaith ar Daith - Cyfres 1",
-      "programme_title": "Adrian Chiles",
-      "short_billing": "Adrian Chiles a Steffan Powell sy'n teithio ar draws Cymru.",
-      "thumbnail_url": "Iaith_ar_Daith_2020S4C_Eleri_Colin_02784.jpg",
-      "duration": "48",
-      "genre": "Ffeithiol a'r Celfyddydau",
-      "genre_id": "1",
-      "full_billing": "Carol Vorderman a'i chydymaith Owain Wyn Evans sy'n teithio Cymru yn dysgu'r iaith.",
-      "clic_aired": "5 Hydref 2026",
-      "fav_id": "814794652",
-      "id": "806208083",
-      "series_id": "806208075",
-      "title": "Iaith ar Daith - Cyfres 1",
       "date_broadcast": "",
       "vs": "0"
     },
@@ -1369,8 +1331,27 @@
       "vs": "0"
     },
     {
-      "count": "1",
+      "count": "6",
       "days_to_expire": "83",
+      "series_title": "Iaith ar Daith - Cyfres 1",
+      "programme_title": "Adrian Chiles",
+      "short_billing": "Adrian Chiles a Steffan Powell sy'n teithio ar draws Cymru.",
+      "thumbnail_url": "Iaith_ar_Daith_2020S4C_Eleri_Colin_02784.jpg",
+      "duration": "48",
+      "genre": "Ffeithiol a'r Celfyddydau",
+      "genre_id": "1",
+      "full_billing": "Carol Vorderman a'i chydymaith Owain Wyn Evans sy'n teithio Cymru yn dysgu'r iaith.",
+      "clic_aired": "5 Hydref 2026",
+      "fav_id": "814794652",
+      "id": "806208083",
+      "series_id": "806208075",
+      "title": "Iaith ar Daith - Cyfres 1",
+      "date_broadcast": "",
+      "vs": "0"
+    },
+    {
+      "count": "1",
+      "days_to_expire": "82",
       "series_title": "24 Awr Newidiodd Gymru",
       "programme_title": "Cymru Yn Euro 2016",
       "short_billing": "Dyma stori Cymru'n curo Gwlad Belg yn Euro 2016.",
@@ -1389,7 +1370,7 @@
     },
     {
       "count": "6",
-      "days_to_expire": "82",
+      "days_to_expire": "81",
       "series_title": "Pen Petrol - Cyfres 3",
       "programme_title": "",
       "short_billing": "Ma' rhywun 'di gosod hydro handbrake mewn car cnebrynga'!",
@@ -1522,7 +1503,7 @@
     },
     {
       "count": "4",
-      "days_to_expire": "78",
+      "days_to_expire": "77",
       "series_title": "Am Le i Fyw",
       "programme_title": "Terry a Catrin",
       "short_billing": "Mae angen cymorth y tîm ar Catrin a Terry.",
@@ -1540,8 +1521,8 @@
       "vs": "0"
     },
     {
-      "count": "10",
-      "days_to_expire": "77",
+      "count": "9",
+      "days_to_expire": "76",
       "series_title": "Garddio a Mwy",
       "programme_title": "",
       "short_billing": "Yr hydref yw'r gwanwyn newydd.",
@@ -1560,7 +1541,7 @@
     },
     {
       "count": "6",
-      "days_to_expire": "76",
+      "days_to_expire": "75",
       "series_title": "Radio Fa'ma - Cyfres 2",
       "programme_title": "Llanberis",
       "short_billing": "Mae 'Radio Fa'ma' wedi cyrraedd Llanberis.",
@@ -1579,7 +1560,7 @@
     },
     {
       "count": "4",
-      "days_to_expire": "75",
+      "days_to_expire": "74",
       "series_title": "Cyfrinachau'r Llyfrgell - Cyfres 1",
       "programme_title": "Maxine Hughes",
       "short_billing": "Y newyddiadurwr Maxine Hughes sy'n rhannu streuon.",
@@ -1598,7 +1579,7 @@
     },
     {
       "count": "4",
-      "days_to_expire": "75",
+      "days_to_expire": "74",
       "series_title": "Stori'r Iaith",
       "programme_title": "Ian Gwyn Hughes",
       "short_billing": "Mae Ian Gwyn Hughes yn adfywio stori ei dad-cu. ",
@@ -1617,7 +1598,7 @@
     },
     {
       "count": "6",
-      "days_to_expire": "74",
+      "days_to_expire": "73",
       "series_title": "Am Dro! - Cyfres 6",
       "programme_title": "",
       "short_billing": "Al, Harri, Jord a Jane sy'n mynd â ni 'Am Dro' y tro hwn.",
@@ -1636,7 +1617,7 @@
     },
     {
       "count": "6",
-      "days_to_expire": "69",
+      "days_to_expire": "68",
       "series_title": "Cynefin - Cyfres 5",
       "programme_title": "Dyffryn Aeron",
       "short_billing": "Byddwn yn darganfod beth sydd gan Aberaeron i'w gynnig.",
@@ -1655,7 +1636,7 @@
     },
     {
       "count": "2",
-      "days_to_expire": "69",
+      "days_to_expire": "68",
       "series_title": "Chwedl Jan Morris",
       "programme_title": "Pennod 1",
       "short_billing": "Portread personol ac unigryw o'r awdur Jan Morris.",
@@ -1674,7 +1655,7 @@
     },
     {
       "count": "6",
-      "days_to_expire": "68",
+      "days_to_expire": "67",
       "series_title": "Sain Ffagan Cyfres 2",
       "programme_title": "Pennod 6",
       "short_billing": "Cawn olwg tu fewn i un o'r adeiladau prysuraf.",
@@ -1693,7 +1674,7 @@
     },
     {
       "count": "3",
-      "days_to_expire": "65",
+      "days_to_expire": "64",
       "series_title": "Llanw",
       "programme_title": "Defnyddio'r Llanw",
       "short_billing": "Defnyddio'r llanw fydd thema rhaglen ola'r gyfres.",
@@ -1712,7 +1693,7 @@
     },
     {
       "count": "6",
-      "days_to_expire": "64",
+      "days_to_expire": "63",
       "series_title": "Codi Hwyl - Cyfres 4",
       "programme_title": "",
       "short_billing": "Mae John a Dilwyn yn ymweld â Roundstone.",
@@ -1731,7 +1712,7 @@
     },
     {
       "count": "6",
-      "days_to_expire": "63",
+      "days_to_expire": "62",
       "series_title": "Y Fets: Cyfres 1",
       "programme_title": "Pennod 6",
       "short_billing": "Mae 'na ofid bod gan Pip y Labrador ganser.",
@@ -1750,7 +1731,7 @@
     },
     {
       "count": "5",
-      "days_to_expire": "61",
+      "days_to_expire": "60",
       "series_title": "Prosiect Pum Mil - Cyfres 5",
       "programme_title": "Penisarwaun",
       "short_billing": "Rydym yn trawsnewid Neuadd Santes Helen, Penisarwaun.",
@@ -1788,7 +1769,7 @@
     },
     {
       "count": "6",
-      "days_to_expire": "57",
+      "days_to_expire": "56",
       "series_title": "Codi Pac - Cyfres 4",
       "programme_title": "Llandudno",
       "short_billing": "Y tro hwn, Llandudno sy'n serennu.",
@@ -1807,7 +1788,7 @@
     },
     {
       "count": "4",
-      "days_to_expire": "56",
+      "days_to_expire": "55",
       "series_title": "Cefn Gwlad",
       "programme_title": "John Dalton Gelligarneddau",
       "short_billing": "Cawn gipolwg ar fywyd y dyn busnes, John Dalton.",
@@ -1826,7 +1807,7 @@
     },
     {
       "count": "4",
-      "days_to_expire": "56",
+      "days_to_expire": "55",
       "series_title": "Lowri Morgan: Her 333",
       "programme_title": "",
       "short_billing": "Bydd Lowri yn parhau â'r her tuag at Ben y Fan.",
@@ -1844,8 +1825,8 @@
       "vs": "0"
     },
     {
-      "count": "7",
-      "days_to_expire": "56",
+      "count": "6",
+      "days_to_expire": "55",
       "series_title": "Straeon Harri Parri",
       "programme_title": "Priodas Nuala Mulligan",
       "short_billing": "Tro hwn: hanes Yncl Jo McLaverty o Connemara.",
@@ -1883,7 +1864,7 @@
     },
     {
       "count": "4",
-      "days_to_expire": "54",
+      "days_to_expire": "53",
       "series_title": "Busnes Bwyd",
       "programme_title": "",
       "short_billing": "Y tro hwn, mae'r tri yn ymweld â Phorth Eirias.",
@@ -1902,7 +1883,7 @@
     },
     {
       "count": "3",
-      "days_to_expire": "50",
+      "days_to_expire": "49",
       "series_title": "Siwrna Scandi Chris",
       "programme_title": "Denmarc",
       "short_billing": "Mae Chris yn profi danteithion Copenhagen yn Denmarc.",
@@ -1940,7 +1921,7 @@
     },
     {
       "count": "6",
-      "days_to_expire": "48",
+      "days_to_expire": "47",
       "series_title": "Iaith ar Daith - Cyfres 3",
       "programme_title": "Amy Dowden",
       "short_billing": "Mae Amy Dowden a'i mentor Aled Jones yn teithio ar draws Cymru.",
@@ -1959,7 +1940,7 @@
     },
     {
       "count": "3",
-      "days_to_expire": "46",
+      "days_to_expire": "45",
       "series_title": "Mike Bubbins - Un Mewn Miliwn",
       "programme_title": "Magu Hyder",
       "short_billing": "Cyfle i siarad Cymraeg gyda'r Prif Weinidog.",
@@ -1978,7 +1959,7 @@
     },
     {
       "count": "7",
-      "days_to_expire": "44",
+      "days_to_expire": "43",
       "series_title": "Ty Ffit",
       "programme_title": "",
       "short_billing": "Rhaglen arbennig yn dathlu taith trawsnewid y criw.",
@@ -1997,7 +1978,7 @@
     },
     {
       "count": "5",
-      "days_to_expire": "44",
+      "days_to_expire": "43",
       "series_title": "Cartrefi Cymru - Cyfres 1",
       "programme_title": "Tai Cyfoes",
       "short_billing": "Tai cyfoes sy'n cael ein sylw tro 'ma.",
@@ -2016,7 +1997,7 @@
     },
     {
       "count": "5",
-      "days_to_expire": "41",
+      "days_to_expire": "40",
       "series_title": "Arfordir Cymru: Sir Benfro",
       "programme_title": "Angle i Amroth",
       "short_billing": "Mae rhaglen ola'n mynd â ni o Angle i Amroth.",
@@ -2035,7 +2016,7 @@
     },
     {
       "count": "4",
-      "days_to_expire": "41",
+      "days_to_expire": "40",
       "series_title": "Priodas Pum Mil",
       "programme_title": "Nicky & Adam",
       "short_billing": "Y tro hwn, Nicky ac Adam o Lanbedrog sy'n priodi.",
@@ -2054,7 +2035,7 @@
     },
     {
       "count": "1",
-      "days_to_expire": "40",
+      "days_to_expire": "39",
       "series_title": "",
       "programme_title": "Cariad Heb Ffiniau: Poliamori a Fi",
       "short_billing": "Dyma olwg ar fywyd agored ag onest Naomi.",
@@ -2073,7 +2054,7 @@
     },
     {
       "count": "2",
-      "days_to_expire": "40",
+      "days_to_expire": "39",
       "series_title": "Cynefin - Cyfres 6",
       "programme_title": "Porthmadog",
       "short_billing": "Mae'r tîm ar grwydr ac yn dysgu am hanes y Cob.",
@@ -2092,7 +2073,7 @@
     },
     {
       "count": "5",
-      "days_to_expire": "38",
+      "days_to_expire": "37",
       "series_title": "Yr Afon",
       "programme_title": "Aled ac Afon Nil",
       "short_billing": "Taith Aled Samuel o Gairo hyd at darddiad Afon Nil.",
@@ -2111,7 +2092,7 @@
     },
     {
       "count": "1",
-      "days_to_expire": "38",
+      "days_to_expire": "37",
       "series_title": "",
       "programme_title": "Sioe Sir Benfro 2026",
       "short_billing": "Uchafbwyntiau Sioe Sir Benfro 2026.",
@@ -2130,7 +2111,7 @@
     },
     {
       "count": "4",
-      "days_to_expire": "36",
+      "days_to_expire": "35",
       "series_title": "Y Ci Perffaith",
       "programme_title": "",
       "short_billing": "Ni'n helpu 4 teulu sy'n ysu am gi.",
@@ -2149,7 +2130,7 @@
     },
     {
       "count": "1",
-      "days_to_expire": "33",
+      "days_to_expire": "32",
       "series_title": "",
       "programme_title": "Y Crwydryn",
       "short_billing": "Pererindod gerddorol drwy Gymru wledig, yn archwilio bywyd a marwolaeth drwy lygaid y dyn mwyaf c–l yn sin canu gwlad Cymraeg - Wil Tân.",
@@ -2168,7 +2149,7 @@
     },
     {
       "count": "2",
-      "days_to_expire": "30",
+      "days_to_expire": "29",
       "series_title": "Sioe Mon 2026",
       "programme_title": "",
       "short_billing": "Uchafbwyntiau diwrnod olaf Sioe Sir Fôn 2026.",
@@ -2187,7 +2168,7 @@
     },
     {
       "count": "1",
-      "days_to_expire": "28",
+      "days_to_expire": "27",
       "series_title": "Heno Aur - Cyfres 2",
       "programme_title": "",
       "short_billing": "Cyfres gydag Angharad Mair a Siân Thomas yn dathlu 30 mlynedd o raglen Heno. Yn y bennod hon, rydyn ni'n edrych yn ôl ar rai o straeon y 90au, o bremiere Jurassic Park yng Nghaerfyrddin a chwmniau o Siapan yn dod i Gymru, i argyfwng Aids y cyfnod a sgwrs arbennig gyda Jonathan Davies; bydd y ddwy hefyd yn sgwrsio gyda gwesteion o'r newydd.",
@@ -2206,7 +2187,7 @@
     },
     {
       "count": "1",
-      "days_to_expire": "26",
+      "days_to_expire": "25",
       "series_title": "",
       "programme_title": "Dim Byd Fel Hogia'r Wyddfa",
       "short_billing": "Rhaglen materion cyfoes ddychanol.",
@@ -2225,7 +2206,7 @@
     },
     {
       "count": "3",
-      "days_to_expire": "17",
+      "days_to_expire": "16",
       "series_title": "Gwlad y Basg Gwilym Bowen Rhys",
       "programme_title": "",
       "short_billing": "Mae Gwilym yn teithio i Iperralde ac Irunea.",
@@ -2243,8 +2224,8 @@
       "vs": "0"
     },
     {
-      "count": "3",
-      "days_to_expire": "14",
+      "count": "2",
+      "days_to_expire": "13",
       "series_title": "Ar Brawf",
       "programme_title": "Bradley a Tiffany",
       "short_billing": "Cyfres ddogfennol yn edrych ar Y Gwasanaeth Prawf.",
@@ -2263,7 +2244,7 @@
     },
     {
       "count": "1",
-      "days_to_expire": "864",
+      "days_to_expire": "863",
       "series_title": "Cneifio Corwen 2026",
       "programme_title": "Uchafbwyntiau",
       "short_billing": "Cneifio Corwen 2026.",
@@ -2281,8 +2262,8 @@
       "vs": "0"
     },
     {
-      "count": "3",
-      "days_to_expire": "14",
+      "count": "2",
+      "days_to_expire": "13",
       "series_title": "Rhys Patchell: Japan a'r Gic Olaf",
       "programme_title": "Pennod 3",
       "short_billing": "Ni'n dilyn tymor cynta' Rhys yn Japan.",
@@ -2301,7 +2282,7 @@
     },
     {
       "count": "18",
-      "days_to_expire": "13",
+      "days_to_expire": "12",
       "series_title": "Y Sioe 2026",
       "programme_title": "Uchafbwyntiau'r Wythnos",
       "short_billing": "Uchafbwyntiau Sioe Frenhinol 2026.",
@@ -2320,7 +2301,7 @@
     },
     {
       "count": "2",
-      "days_to_expire": "13",
+      "days_to_expire": "12",
       "series_title": "Gerddi Cymru - Cyfres 1",
       "programme_title": "Plas Brondanw Porthmadog a Gardd Dewston Cas-Gwent",
       "short_billing": "Tro hwn: gardd Plas Brondanw a Gardd Dewstow.",
@@ -2339,7 +2320,7 @@
     },
     {
       "count": "2",
-      "days_to_expire": "12",
+      "days_to_expire": "11",
       "series_title": "Cymry ar Gynfas - Cyfres 4",
       "programme_title": "Aled Jones",
       "short_billing": "Mae Steve 'Pablo' Jones yn cwrdd â Aled Jones.",
@@ -2358,7 +2339,7 @@
     },
     {
       "count": "1",
-      "days_to_expire": "11",
+      "days_to_expire": "10",
       "series_title": "",
       "programme_title": "Eigra",
       "short_billing": "Rhaglen arbennig yn dathlu Eigra Lewis Roberts.",
@@ -2377,7 +2358,7 @@
     },
     {
       "count": "1",
-      "days_to_expire": "5",
+      "days_to_expire": "4",
       "series_title": "Iolo: Natur Bregus Cymru",
       "programme_title": "Cynhesu Byd-eang",
       "short_billing": "Mae Iolo yn edrych ar effaith cynhesu byd-eang ar fywyd gwyllt.",
@@ -2396,7 +2377,7 @@
     },
     {
       "count": "1",
-      "days_to_expire": "4",
+      "days_to_expire": "3",
       "series_title": "Richard Holt: Yr Academi Felys -2",
       "programme_title": "",
       "short_billing": "Mae'r pobyddion yn cystadlu am y brif wobr.",
@@ -2415,7 +2396,7 @@
     },
     {
       "count": "1",
-      "days_to_expire": "2",
+      "days_to_expire": "1",
       "series_title": "Taclo'r Ty",
       "programme_title": "",
       "short_billing": "Gweddnewid caban pren yng ngorllewin Cymru.",
@@ -2434,7 +2415,7 @@
     },
     {
       "count": "1",
-      "days_to_expire": "1",
+      "days_to_expire": "0",
       "series_title": "",
       "programme_title": "Alex Humphreys: Epilepsi a Fi",
       "short_billing": "Mae Alex Humphreys yn darganfod mwy am epilepsi.",
@@ -2453,7 +2434,7 @@
     },
     {
       "count": "1",
-      "days_to_expire": "1",
+      "days_to_expire": "0",
       "series_title": "Cymoedd Roy Noble",
       "programme_title": "",
       "short_billing": "Yn rhaglen ola'r gyfres bydd Roy yn ymweld â Chaerffili.",
@@ -2471,27 +2452,8 @@
       "vs": "0"
     },
     {
-      "count": "1",
-      "days_to_expire": "0",
-      "series_title": "Cynefin - Cyfres 3",
-      "programme_title": "Lerpwl",
-      "short_billing": "Yn y rhaglen olaf i ni'n croesi'r ffîn i Lerpwl.",
-      "thumbnail_url": "Cynefin_2019-20S4C_P12_Lerpwl_003.jpg",
-      "duration": "47",
-      "genre": "Ffeithiol a'r Celfyddydau",
-      "genre_id": "1",
-      "full_billing": "Yn rhaglen olaf y gyfres bydd Heledd Cynwal, Iestyn Jones a Siôn Tomos Owen yn croesi'r ffîn ac yn ymweld â Lerpwl, yn ôl rhai, prifddinas gogledd Cymru. ",
-      "clic_aired": "13 Gorffennaf 2026",
-      "fav_id": "796376120",
-      "id": "803925195",
-      "series_id": "803924988",
-      "title": "Cynefin - Cyfres 3",
-      "date_broadcast": "",
-      "vs": "0"
-    },
-    {
       "count": "4",
-      "days_to_expire": "139",
+      "days_to_expire": "138",
       "series_title": "Y Wal",
       "programme_title": "Sbaen a Moroco",
       "short_billing": "Yn Ceuta mae pobl yn croesi o Affrica i Ewrop.",
@@ -2529,7 +2491,7 @@
     },
     {
       "count": "4",
-      "days_to_expire": "722",
+      "days_to_expire": "721",
       "series_title": "Pencampwriaeth Cneifio'r Byd",
       "programme_title": "",
       "short_billing": "Uchafbwyntiau o ddiwrnod olaf Pencampwriaeth Cneifio'r Byd yn Seland Newydd, 4-7 o Fawrth 2026. ",
