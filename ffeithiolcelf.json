@@ -58,6 +58,25 @@
       "vs": "0"
     },
     {
+      "count": "24",
+      "days_to_expire": "33",
+      "series_title": "Heno",
+      "programme_title": "",
+      "short_billing": "Bydd Aleighcia Scott yn ymuno â ni.",
+      "thumbnail_url": "Heno_2026-27_cyfres_grwp_50.jpg",
+      "duration": "23",
+      "genre": "Ffeithiol a'r Celfyddydau",
+      "genre_id": "1",
+      "full_billing": "Bydd Aleighcia Scott yn ymuno â ni am sgwrs a chân Nadoligaidd.",
+      "clic_aired": "18 Rhagfyr 2026",
+      "fav_id": "520950912",
+      "id": "949085226",
+      "series_id": "949083912",
+      "title": "Heno",
+      "date_broadcast": "2026-12-21 12:30:00",
+      "vs": "0"
+    },
+    {
       "count": "23",
       "days_to_expire": "33",
       "series_title": "Prynhawn Da",
@@ -115,25 +134,6 @@
       "vs": "0"
     },
     {
-      "count": "24",
-      "days_to_expire": "33",
-      "series_title": "Heno",
-      "programme_title": "",
-      "short_billing": "Bydd Aleighcia Scott yn ymuno â ni.",
-      "thumbnail_url": "Heno_2026-27_cyfres_grwp_50.jpg",
-      "duration": "23",
-      "genre": "Ffeithiol a'r Celfyddydau",
-      "genre_id": "1",
-      "full_billing": "Bydd Prif Weinidog Cymru, Rhun ap Iorwerth, yn ymuno â Trystan yn y stiwdio.",
-      "clic_aired": "17 Rhagfyr 2026",
-      "fav_id": "520950912",
-      "id": "949085219",
-      "series_id": "949083912",
-      "title": "Heno",
-      "date_broadcast": "2026-12-18 12:30:00",
-      "vs": "0"
-    },
-    {
       "count": "5",
       "days_to_expire": "147",
       "series_title": "Cynefin - Cyfres 2",
@@ -173,7 +173,7 @@
     },
     {
       "count": "1",
-      "days_to_expire": "146",
+      "days_to_expire": "145",
       "series_title": "",
       "programme_title": "Cyfrinach Dad",
       "short_billing": "Taith Ceri Bostock ar drywydd ei hunaniaeth coll.",
@@ -230,7 +230,7 @@
     },
     {
       "count": "9",
-      "days_to_expire": "145",
+      "days_to_expire": "144",
       "series_title": "Ffermio",
       "programme_title": "",
       "short_billing": "Cyfres sy'n edrych ar y byd amaeth.",
@@ -249,7 +249,7 @@
     },
     {
       "count": "5",
-      "days_to_expire": "145",
+      "days_to_expire": "144",
       "series_title": "Portmeirion",
       "programme_title": "",
       "short_billing": "Mae dathliadau'r canmlwyddiant yn parhau dros yr haf.",
@@ -268,7 +268,7 @@
     },
     {
       "count": "4",
-      "days_to_expire": "145",
+      "days_to_expire": "144",
       "series_title": "Sgwrs Dan y Lloer",
       "programme_title": "Robin McBryde",
       "short_billing": "Fe ddown ni nabod yr arwr rygbi Robin McBryde.",
@@ -496,7 +496,7 @@
     },
     {
       "count": "9",
-      "days_to_expire": "137",
+      "days_to_expire": "136",
       "series_title": "Y Ffair Aeaf",
       "programme_title": "Uchafbwyntiau'r Ffair Aeaf",
       "short_billing": "Uchafbwyntiau Ffair Aeaf Frenhinol Cymru 2026.",
@@ -705,7 +705,7 @@
     },
     {
       "count": "1",
-      "days_to_expire": "129",
+      "days_to_expire": "128",
       "series_title": "",
       "programme_title": "Cowbois Tecsas",
       "short_billing": "Wil ac Aeron sy'n teithio draw i Tecsas – er mwyn gwireddu breuddwyd oes o gael bod yn gowbois! ",
@@ -724,7 +724,7 @@
     },
     {
       "count": "5",
-      "days_to_expire": "128",
+      "days_to_expire": "127",
       "series_title": "Dim Cwsg i Quinnell",
       "programme_title": "",
       "short_billing": "Mae Scott yn Amazon ac yng ngwesty Portmeirion.",
@@ -800,7 +800,7 @@
     },
     {
       "count": "4",
-      "days_to_expire": "124",
+      "days_to_expire": "123",
       "series_title": "Y Cyfweliad",
       "programme_title": "Elin Fflur",
       "short_billing": "Elin Fflur sy'n cael ei holi gan y criw chwilfrydig. ",
@@ -824,16 +824,16 @@
       "programme_title": "",
       "short_billing": "Holl gyffro Eisteddfod y Ffermwyr Ifanc 2026.",
       "thumbnail_url": "Eistedffod_ffermwyr_ifanc_2026S4C_001.jpg",
-      "duration": "218",
+      "duration": "288",
       "genre": "Ffeithiol a'r Celfyddydau",
       "genre_id": "1",
       "full_billing": "Ifan Jones Evans, Eleri Siôn a Terwyn Davies sy'n cyflwyno holl gyffro Eisteddfod y Ffermwyr Ifanc 2026 o Bafiliwn Pontrhydfendigaid.",
       "clic_aired": "21 Tachwedd 2026",
       "fav_id": "537583011",
-      "id": "950836538",
+      "id": "950836545",
       "series_id": "950836533",
       "title": "Eisteddfod Ffermwyr Ifanc 2026",
-      "date_broadcast": "2026-11-21 15:00:00",
+      "date_broadcast": "",
       "vs": "0"
     },
     {
@@ -875,8 +875,8 @@
       "vs": "0"
     },
     {
-      "count": "4",
-      "days_to_expire": "120",
+      "count": "3",
+      "days_to_expire": "119",
       "series_title": "Pawb a'i Farn",
       "programme_title": "",
       "short_billing": "Y tro hwn: Trafodwn cau ysgolion bach.",
@@ -1009,7 +1009,7 @@
     },
     {
       "count": "4",
-      "days_to_expire": "111",
+      "days_to_expire": "110",
       "series_title": "Pitts Stop America",
       "programme_title": "",
       "short_billing": "Mae'r brodyr ar drywydd teulu yn ardal Scranton.",
@@ -1028,7 +1028,7 @@
     },
     {
       "count": "6",
-      "days_to_expire": "110",
+      "days_to_expire": "109",
       "series_title": "Cefn Gwlad",
       "programme_title": "Brett Garner",
       "short_billing": "Pysgotwr prysuraf Pen Llyn-'Brummie' Brett Garner.",
@@ -1047,7 +1047,7 @@
     },
     {
       "count": "6",
-      "days_to_expire": "110",
+      "days_to_expire": "109",
       "series_title": "Cegin Clwyd Bryn Williams",
       "programme_title": "",
       "short_billing": "Cyfres goginio newydd gyda'r cogydd Bryn Williams ",
@@ -1218,7 +1218,7 @@
     },
     {
       "count": "1",
-      "days_to_expire": "88",
+      "days_to_expire": "87",
       "series_title": "",
       "programme_title": "Alex Jones: Un diwrnod yn Aberfan ",
       "short_billing": "Dogfen ar drychineb Aberfan gydag Alex Jones.",
@@ -1294,7 +1294,7 @@
     },
     {
       "count": "1",
-      "days_to_expire": "81",
+      "days_to_expire": "80",
       "series_title": "",
       "programme_title": "Yr Actor A'r Eicon",
       "short_billing": "Yr actor Kimberley Abodunrin sy'n dysgu mwy am Betty Campbell, prifathrawes ddu gyntaf Cymru. ",
@@ -1332,7 +1332,7 @@
     },
     {
       "count": "1",
-      "days_to_expire": "80",
+      "days_to_expire": "79",
       "series_title": "",
       "programme_title": "Dafydd Owain: Ymarfer Byw (I'r Byw)",
       "short_billing": "Mae Dafydd yn ein gwahodd i fyd 'Ymarfer Byw'.",
@@ -1389,7 +1389,7 @@
     },
     {
       "count": "5",
-      "days_to_expire": "77",
+      "days_to_expire": "76",
       "series_title": "Athrawon",
       "programme_title": "",
       "short_billing": "Mae'r athrawon yn cyrraedd diwedd eu blwyddyn brawf.",
@@ -1408,7 +1408,7 @@
     },
     {
       "count": "4",
-      "days_to_expire": "77",
+      "days_to_expire": "76",
       "series_title": "Gwalia Aleighcia",
       "programme_title": "",
       "short_billing": "Bydd Aleighcia yn dysgu am ddau hanes cythryblus.",
@@ -1446,7 +1446,7 @@
     },
     {
       "count": "6",
-      "days_to_expire": "75",
+      "days_to_expire": "74",
       "series_title": "Y Sin",
       "programme_title": "",
       "short_billing": "Mae Joe yn cwrdd â Llyr Evans yng Nghaerdydd.",
@@ -1460,25 +1460,6 @@
       "id": "931526088",
       "series_id": "931525915",
       "title": "Y Sin",
-      "date_broadcast": "",
-      "vs": "0"
-    },
-    {
-      "count": "3",
-      "days_to_expire": "74",
-      "series_title": "Iaith ar Daith",
-      "programme_title": "Alun Wyn Jones",
-      "short_billing": "Callum Scott Howells sy'n dysgu Cymraeg. ",
-      "thumbnail_url": "Iaith_ar_Daith_2025S4C_P1_Alun_Wyn_Jones-7.jpg",
-      "duration": "48",
-      "genre": "Ffeithiol a'r Celfyddydau",
-      "genre_id": "1",
-      "full_billing": "Y cyn-chwaraewr rygbi Alun Wyn Jones sy'n dysgu Cymraeg efo help yr actor Steffan Rhodri.",
-      "clic_aired": "5 Hydref 2026",
-      "fav_id": "814794652",
-      "id": "940802171",
-      "series_id": "940802161",
-      "title": "Iaith ar Daith",
       "date_broadcast": "",
       "vs": "0"
     },
@@ -1502,8 +1483,27 @@
       "vs": "0"
     },
     {
-      "count": "1",
+      "count": "3",
       "days_to_expire": "74",
+      "series_title": "Iaith ar Daith",
+      "programme_title": "Alun Wyn Jones",
+      "short_billing": "Callum Scott Howells sy'n dysgu Cymraeg. ",
+      "thumbnail_url": "Iaith_ar_Daith_2025S4C_P1_Alun_Wyn_Jones-7.jpg",
+      "duration": "48",
+      "genre": "Ffeithiol a'r Celfyddydau",
+      "genre_id": "1",
+      "full_billing": "Y cyn-chwaraewr rygbi Alun Wyn Jones sy'n dysgu Cymraeg efo help yr actor Steffan Rhodri.",
+      "clic_aired": "5 Hydref 2026",
+      "fav_id": "814794652",
+      "id": "940802171",
+      "series_id": "940802161",
+      "title": "Iaith ar Daith",
+      "date_broadcast": "",
+      "vs": "0"
+    },
+    {
+      "count": "1",
+      "days_to_expire": "73",
       "series_title": "24 Awr Newidiodd Gymru",
       "programme_title": "Cymru Yn Euro 2016",
       "short_billing": "Dyma stori Cymru'n curo Gwlad Belg yn Euro 2016.",
@@ -1655,7 +1655,7 @@
     },
     {
       "count": "4",
-      "days_to_expire": "69",
+      "days_to_expire": "68",
       "series_title": "Am Le i Fyw",
       "programme_title": "Terry a Catrin",
       "short_billing": "Mae angen cymorth y tîm ar Catrin a Terry.",
@@ -1674,7 +1674,7 @@
     },
     {
       "count": "8",
-      "days_to_expire": "68",
+      "days_to_expire": "67",
       "series_title": "Garddio a Mwy",
       "programme_title": "",
       "short_billing": "Yr hydref yw'r gwanwyn newydd.",
@@ -1750,7 +1750,7 @@
     },
     {
       "count": "6",
-      "days_to_expire": "65",
+      "days_to_expire": "64",
       "series_title": "Am Dro! - Cyfres 6",
       "programme_title": "",
       "short_billing": "Al, Harri, Jord a Jane sy'n mynd â ni 'Am Dro' y tro hwn.",
@@ -1769,7 +1769,7 @@
     },
     {
       "count": "6",
-      "days_to_expire": "60",
+      "days_to_expire": "59",
       "series_title": "Cynefin - Cyfres 5",
       "programme_title": "Dyffryn Aeron",
       "short_billing": "Byddwn yn darganfod beth sydd gan Aberaeron i'w gynnig.",
@@ -2035,7 +2035,7 @@
     },
     {
       "count": "3",
-      "days_to_expire": "41",
+      "days_to_expire": "40",
       "series_title": "Siwrna Scandi Chris",
       "programme_title": "Denmarc",
       "short_billing": "Mae Chris yn profi danteithion Copenhagen yn Denmarc.",
@@ -2092,7 +2092,7 @@
     },
     {
       "count": "3",
-      "days_to_expire": "37",
+      "days_to_expire": "36",
       "series_title": "Mike Bubbins - Un Mewn Miliwn",
       "programme_title": "Magu Hyder",
       "short_billing": "Cyfle i siarad Cymraeg gyda'r Prif Weinidog.",
@@ -2187,7 +2187,7 @@
     },
     {
       "count": "2",
-      "days_to_expire": "31",
+      "days_to_expire": "30",
       "series_title": "Cynefin - Cyfres 6",
       "programme_title": "Porthmadog",
       "short_billing": "Mae'r tîm ar grwydr ac yn dysgu am hanes y Cob.",
@@ -2225,7 +2225,7 @@
     },
     {
       "count": "1",
-      "days_to_expire": "29",
+      "days_to_expire": "28",
       "series_title": "",
       "programme_title": "Sioe Sir Benfro 2026",
       "short_billing": "Uchafbwyntiau Sioe Sir Benfro 2026.",
@@ -2282,7 +2282,7 @@
     },
     {
       "count": "2",
-      "days_to_expire": "21",
+      "days_to_expire": "20",
       "series_title": "Sioe Mon 2026",
       "programme_title": "",
       "short_billing": "Uchafbwyntiau diwrnod olaf Sioe Sir Fôn 2026.",
@@ -2414,8 +2414,8 @@
       "vs": "0"
     },
     {
-      "count": "6",
-      "days_to_expire": "4",
+      "count": "5",
+      "days_to_expire": "3",
       "series_title": "Y Sioe 2026",
       "programme_title": "Uchafbwyntiau'r Wythnos",
       "short_billing": "Uchafbwyntiau Sioe Frenhinol 2026.",
@@ -2472,7 +2472,7 @@
     },
     {
       "count": "1",
-      "days_to_expire": "2",
+      "days_to_expire": "1",
       "series_title": "",
       "programme_title": "Eigra",
       "short_billing": "Rhaglen arbennig yn dathlu Eigra Lewis Roberts.",
@@ -2491,7 +2491,7 @@
     },
     {
       "count": "4",
-      "days_to_expire": "130",
+      "days_to_expire": "129",
       "series_title": "Y Wal",
       "programme_title": "Sbaen a Moroco",
       "short_billing": "Yn Ceuta mae pobl yn croesi o Affrica i Ewrop.",
